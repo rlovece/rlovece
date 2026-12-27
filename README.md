@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ruth Lovece
 
-<!--
-**rlovece/rlovece** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hago que los sistemas críticos cambien sin romperse y dejen evidencia de lo que pasó.**
 
-Here are some ideas to get you started:
+PM y analista funcional que baja al código cuando hace falta: migraciones, modelado de datos, QA automatizado y trazabilidad. Maestra FIDE de ajedrez (WFM): calculo variantes antes de mover.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Lo que pienso
+
+*Lo que se hace rápido viene con decisiones que nadie tomó. Mi oficio es encontrarlas antes de que lleguen a producción.*
+
+## Lo que se puede ver acá
+
+[automatizacionBusquedaEmpleo](https://github.com/rlovece/automatizacionBusquedaEmpleo): flujo n8n + Gemini donde la IA sugiere y la persona decide. Nunca aprieta "enviar".
+
+Casi todo lo que hago vive en repos privados, de clientes o propios.
+
+🌐 [ruthlovece.com](https://ruthlovece.com)
